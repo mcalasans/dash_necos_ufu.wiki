@@ -1,4 +1,3 @@
-Welcome to the dash_necos_ufu wiki!
 # dash_necos_ufu
 
 Para compreensão do conceito de streaming adaptativo, recomenda-se a leitura do artigo [Adaptive Streaming](https://bitmovin.com/adaptive-streaming/). Outras referências de apoio sobre o MPEG-DASH:
